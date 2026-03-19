@@ -1,16 +1,15 @@
-## Hi there 👋
+# ⚡ System. Data. Logic.
 
-<!--
-**mrl-logic/mrl-logic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Mohamed Rayane Lagtait** 
+> *Informatique Décisionnelle et Statistique*
 
-Here are some ideas to get you started:
+I specialize in building deep backend architectures, writing high-performance scripts, and designing predictive models that turn raw data into functional reality. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Arsenal
+* **Backend & Systems:** C, C++, Python
+* **Data & Logic:** SQL, Statistical Modeling, Predictive Analysis
+* **Architecture:** Linux, Systems Management, Data Engineering
+
+### 📡 Initialize Connection
+* **Portfolio:** to add
+* **Direct:** rlagtait@gmail.com
